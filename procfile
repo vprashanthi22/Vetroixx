@@ -1,0 +1,1 @@
+web: gunicorn "job_application.app:create_app()"
